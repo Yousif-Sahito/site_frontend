@@ -1,16 +1,28 @@
-# React + Vite
+# Portfolio Site Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React and Vite frontend for a project showcase. The application includes public home and project-detail pages alongside admin login, dashboard, and project-management screens.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React and React Router
+- Vite
+- Axios for API requests
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Install Node.js and npm, then run:
 
-## Expanding the ESLint configuration
+```sh
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Use `npm run build` to create a production build, `npm run lint` to run ESLint, and `npm run preview` to preview a build locally. Configure the API base URL in the existing API client to point to a running backend.
+
+## Application areas
+
+- Public portfolio home and project details
+- Admin authentication and dashboard
+- Project creation and management
+
+The backend is maintained separately; configure trusted origins and API access in that service before deployment.
